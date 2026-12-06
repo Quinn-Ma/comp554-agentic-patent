@@ -1,0 +1,18 @@
+The invention is a way of recording robot demonstrations for imitation learning so that the
+recorded actions line up with what the camera saw.
+
+An operator moves a leader arm. A follower arm copies the leader arm: a controller reads the
+joint positions of the leader arm and sends them to the follower arm as joint position
+commands. A camera pointed at the follower arm records camera frames. Each joint position
+command and each camera frame gets a timestamp from the controller clock.
+
+The commands reach the follower arm, and the frames reach the controller, after a transport
+delay that changes with the network and the camera driver. If the data is stored as it
+arrives, each frame is paired with a command the follower arm had not yet executed, and a
+policy trained on the data learns actions that are early.
+
+The controller estimates the transport delay by finding the time shift that maximizes the
+correlation between the commanded joint positions and the joint positions measured by the
+follower arm encoders. It then shifts the command timestamps by the estimated delay, pairs
+each camera frame with the command nearest in shifted time, and writes the pairs to storage
+as a demonstration episode. The delay is estimated again for every episode.

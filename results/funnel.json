@@ -1,0 +1,34 @@
+{
+  "steps": {
+    "applications": 26808,
+    "granted": 11532,
+    "in_domain": 6659,
+    "with_summary_and_description": 6386,
+    "with_independent_method_claim": 3265
+  },
+  "decisions": {
+    "ACCEPTED": 11532,
+    "REJECTED": 2975,
+    "PENDING": 12301
+  },
+  "in_domain": {
+    "Energy Systems": 171,
+    "Industrial Automation": 49,
+    "Medical Devices": 460,
+    "Consumer Electronics": 715,
+    "Telecommunications": 1300,
+    "Computer Science": 1267,
+    "Electrical Engineering": 1810,
+    "Mechanical Engineering": 887
+  },
+  "eligible": {
+    "Energy Systems": 76,
+    "Industrial Automation": 29,
+    "Medical Devices": 153,
+    "Consumer Electronics": 341,
+    "Telecommunications": 891,
+    "Computer Science": 850,
+    "Electrical Engineering": 711,
+    "Mechanical Engineering": 214
+  }
+}

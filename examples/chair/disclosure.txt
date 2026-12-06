@@ -1,0 +1,15 @@
+The invention is an office chair in which the seat moves when the user leans back.
+
+The chair has a base frame. A backrest is attached to the frame through a pivot so that it
+can tilt rearward. The seat is carried on a pair of slide rails fixed to the frame and can
+slide forward and backward. A linkage bar connects the lower end of the backrest to the
+underside of the seat. When the user leans back and the backrest tilts rearward, the linkage
+bar pushes the seat forward along the rails, so the hips of the user stay in contact with
+the lumbar region of the backrest. A gas spring between the frame and the backrest resists
+the tilt and returns the backrest to the upright position.
+
+In known chairs the seat is fixed, and the lower back of the user loses contact with the
+backrest when reclining.
+
+In one version, a knob on the side of the seat moves the point where the linkage bar
+attaches to the seat, which changes how far the seat travels per degree of tilt.

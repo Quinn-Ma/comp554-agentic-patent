@@ -1,0 +1,1 @@
+A method comprising: receiving commands; determining a delay; optimizing the data based only on the delay; and generating an improved episode, wherein the episode is always stored.

@@ -1,0 +1,31 @@
+{
+  "entities": [
+    {"id": "leader", "name": "leader arm", "type": "component", "observability": "external_structure", "novel": false, "aliases": []},
+    {"id": "follower", "name": "follower arm", "type": "component", "observability": "external_structure", "novel": false, "aliases": []},
+    {"id": "camera", "name": "camera", "type": "component", "observability": "external_structure", "novel": false, "aliases": []},
+    {"id": "controller", "name": "controller", "type": "component", "observability": "internal_structure", "novel": false, "aliases": ["processor"]},
+    {"id": "encoder", "name": "encoder", "type": "component", "observability": "internal_structure", "novel": false, "aliases": ["follower arm encoder"]},
+    {"id": "storage", "name": "memory", "type": "component", "observability": "internal_structure", "novel": false, "aliases": ["storage"]},
+    {"id": "command", "name": "joint position command", "type": "signal", "observability": "data_format", "novel": true, "aliases": ["command"]},
+    {"id": "frame", "name": "camera frame", "type": "data", "observability": "data_format", "novel": true, "aliases": ["frame"]},
+    {"id": "measured", "name": "measured joint position", "type": "signal", "observability": "data_format", "novel": false, "aliases": []},
+    {"id": "timestamp", "name": "timestamp", "type": "data", "observability": "data_format", "novel": true, "aliases": []},
+    {"id": "delay", "name": "transport delay", "type": "parameter", "observability": "internal_logic", "novel": true, "aliases": ["delay"]},
+    {"id": "episode", "name": "demonstration episode", "type": "data", "observability": "data_format", "novel": true, "aliases": ["episode"]},
+    {"id": "policy", "name": "policy", "type": "data", "observability": "internal_logic", "novel": false, "aliases": []}
+  ],
+  "relations": [
+    {"source": "controller", "label": "sends joint position commands derived from", "target": "leader", "kind": "functional"},
+    {"source": "follower", "label": "is driven by", "target": "command", "kind": "functional"},
+    {"source": "camera", "label": "records", "target": "frame", "kind": "functional"},
+    {"source": "encoder", "label": "produces", "target": "measured", "kind": "functional"},
+    {"source": "timestamp", "label": "is assigned to", "target": "command", "kind": "dependency"},
+    {"source": "timestamp", "label": "is assigned to", "target": "frame", "kind": "dependency"},
+    {"source": "delay", "label": "is estimated between", "target": "command", "kind": "functional"},
+    {"source": "delay", "label": "shifts", "target": "timestamp", "kind": "causal"},
+    {"source": "episode", "label": "pairs each camera frame with", "target": "command", "kind": "structural"},
+    {"source": "episode", "label": "contains", "target": "frame", "kind": "structural"},
+    {"source": "episode", "label": "is written to", "target": "storage", "kind": "functional"},
+    {"source": "policy", "label": "is trained on", "target": "episode", "kind": "dependency"}
+  ]
+}

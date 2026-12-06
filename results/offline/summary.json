@@ -1,0 +1,228 @@
+{
+  "patents": 3265,
+  "overall": {
+    "utility": 0.7142228233317534,
+    "breadth": 0.7407359005901932,
+    "novelty": 0.5116214732103967,
+    "detectability": 0.7415289558364883,
+    "fidelity": 0.9607085136823319,
+    "abstraction": 0.35085548528592075,
+    "complexity": 0.318402418042969
+  },
+  "sd": {
+    "utility": 0.06787691024919149,
+    "breadth": 0.04152860918469607,
+    "novelty": 0.26825318610734517,
+    "detectability": 0.1190471345781311,
+    "fidelity": 0.05799739044745223,
+    "abstraction": 0.20894980624307963,
+    "complexity": 0.13437581736356524
+  },
+  "domains": [
+    {
+      "domain": "Energy Systems",
+      "patents": 76,
+      "utility": 0.7268707783533843,
+      "breadth": 0.7414934097933689,
+      "novelty": 0.5355020384620179,
+      "detectability": 0.7603707198928297,
+      "fidelity": 0.9618980561382023,
+      "abstraction": 0.309829405001552,
+      "complexity": 0.32821014916456054,
+      "utility_sd": 0.06812491728864564
+    },
+    {
+      "domain": "Industrial Automation",
+      "patents": 29,
+      "utility": 0.7242559939553751,
+      "breadth": 0.7571670475207124,
+      "novelty": 0.5804254858913814,
+      "detectability": 0.7336595860280071,
+      "fidelity": 0.9648765204893391,
+      "abstraction": 0.38530602218690563,
+      "complexity": 0.30528665401028365,
+      "utility_sd": 0.06973081598960344
+    },
+    {
+      "domain": "Medical Devices",
+      "patents": 153,
+      "utility": 0.7318872942792989,
+      "breadth": 0.7359350984983521,
+      "novelty": 0.49747078157360664,
+      "detectability": 0.8090251962626455,
+      "fidelity": 0.9540511754333076,
+      "abstraction": 0.2940433284777876,
+      "complexity": 0.31111515761433106,
+      "utility_sd": 0.06723598930804556
+    },
+    {
+      "domain": "Consumer Electronics",
+      "patents": 341,
+      "utility": 0.6972166080921259,
+      "breadth": 0.7503924486657769,
+      "novelty": 0.5140866980307063,
+      "detectability": 0.7456757192512098,
+      "fidelity": 0.9546426926849827,
+      "abstraction": 0.44697380102369777,
+      "complexity": 0.3345241090562225,
+      "utility_sd": 0.06965291325449433
+    },
+    {
+      "domain": "Telecommunications",
+      "patents": 891,
+      "utility": 0.706575719080859,
+      "breadth": 0.7430096508331248,
+      "novelty": 0.48861168038606767,
+      "detectability": 0.7442079585329954,
+      "fidelity": 0.9629473215610427,
+      "abstraction": 0.3677968335283048,
+      "complexity": 0.33152546329977145,
+      "utility_sd": 0.06608591416609824
+    },
+    {
+      "domain": "Computer Science",
+      "patents": 850,
+      "utility": 0.7019197763680081,
+      "breadth": 0.7415529335737266,
+      "novelty": 0.519242025371611,
+      "detectability": 0.7149847627816039,
+      "fidelity": 0.9608246796160957,
+      "abstraction": 0.39766914722732477,
+      "complexity": 0.3274165959076643,
+      "utility_sd": 0.06741763758890422
+    },
+    {
+      "domain": "Electrical Engineering",
+      "patents": 711,
+      "utility": 0.732343218598025,
+      "breadth": 0.7323592011295611,
+      "novelty": 0.516396642121708,
+      "detectability": 0.7326147809316002,
+      "fidelity": 0.9618242527789301,
+      "abstraction": 0.2635922403857481,
+      "complexity": 0.28554332498790164,
+      "utility_sd": 0.06128201884918912
+    },
+    {
+      "domain": "Mechanical Engineering",
+      "patents": 214,
+      "utility": 0.7433434195206359,
+      "breadth": 0.7414041701224605,
+      "novelty": 0.5496742106091549,
+      "detectability": 0.8049346455466801,
+      "fidelity": 0.9606567890413764,
+      "abstraction": 0.2816622331663463,
+      "complexity": 0.31494706502951036,
+      "utility_sd": 0.07014305784660209
+    }
+  ],
+  "edits": [
+    {
+      "edit": "narrow_transition",
+      "target": "breadth",
+      "expected": "down",
+      "applicable": 3166,
+      "share_expected": 0.9939987365761213,
+      "share_unchanged": 0.003158559696778269,
+      "share_opposite": 0.002842703727100442,
+      "mean_delta": {
+        "utility": -0.0009413644320114229,
+        "breadth": -0.005952225157725718,
+        "novelty": 0.0,
+        "detectability": 0.0,
+        "fidelity": -2.7334552734704228e-05,
+        "abstraction": 9.879165162213585e-06,
+        "complexity": -0.0003412522835540936
+      },
+      "mean_abs_delta_others": 8.220626039534203e-05
+    },
+    {
+      "edit": "drop_last_element",
+      "target": "novelty",
+      "expected": "down",
+      "applicable": 2670,
+      "share_expected": 0.4352059925093633,
+      "share_unchanged": 0.5647940074906367,
+      "share_opposite": 0.0,
+      "mean_delta": {
+        "utility": -0.001764860133753486,
+        "breadth": 0.002407823023158751,
+        "novelty": -0.05738981507870166,
+        "detectability": 0.0036030592875992613,
+        "fidelity": 0.0020920753015025574,
+        "abstraction": -0.0040473696755848314,
+        "complexity": -0.034650326988335346
+      },
+      "mean_abs_delta_others": 0.02624697207206198
+    },
+    {
+      "edit": "break_antecedent",
+      "target": "fidelity",
+      "expected": "down",
+      "applicable": 3227,
+      "share_expected": 0.8035326929036256,
+      "share_unchanged": 0.1267431050511311,
+      "share_opposite": 0.06972420204524327,
+      "mean_delta": {
+        "utility": -0.009436364480528835,
+        "breadth": 2.748104630335565e-05,
+        "novelty": 0.0,
+        "detectability": 0.0,
+        "fidelity": -0.05650965365461965,
+        "abstraction": 0.00013601427485670326,
+        "complexity": 0.0
+      },
+      "mean_abs_delta_others": 4.8008617907360585e-05
+    },
+    {
+      "edit": "add_result_clause",
+      "target": "abstraction",
+      "expected": "up",
+      "applicable": 3265,
+      "share_expected": 0.9996937212863706,
+      "share_unchanged": 0.0,
+      "share_opposite": 0.00030627871362940275,
+      "mean_delta": {
+        "utility": -0.01005957367359979,
+        "breadth": 0.0016748348180216795,
+        "novelty": 7.154179476255724e-05,
+        "detectability": -1.8335657002633565e-05,
+        "fidelity": -5.596259093751021e-05,
+        "abstraction": 0.059697849272985055,
+        "complexity": 0.0023316711334577804
+      },
+      "mean_abs_delta_others": 0.001185687314396493
+    },
+    {
+      "edit": "merge_elements",
+      "target": "complexity",
+      "expected": "up",
+      "applicable": 3082,
+      "share_expected": 0.9993510707332901,
+      "share_unchanged": 0.0006489292667099286,
+      "share_opposite": 0.0,
+      "mean_delta": {
+        "utility": -0.014454679367308697,
+        "breadth": 0.00021216054961007517,
+        "novelty": 0.02913190027558513,
+        "detectability": 0.0,
+        "fidelity": 0.01518313616899771,
+        "abstraction": 0.00010226564875667937,
+        "complexity": 0.1311530075492884
+      },
+      "mean_abs_delta_others": 0.011642563867613262
+    }
+  ],
+  "medians": {
+    "claim_words": 127,
+    "disclosure_words": 7040,
+    "entities": 40,
+    "novel": 10,
+    "relations": 93,
+    "coverage": 0.6,
+    "elements": 4,
+    "seconds_extract": 0.16938629990909249,
+    "seconds_score": 0.00895619997754693,
+    "coverage_at_least_half": 0.7038284839203676
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+nltk_data/
+runs/
+__pycache__/
+.pytest_cache/
+report/REPORT.html
+data/

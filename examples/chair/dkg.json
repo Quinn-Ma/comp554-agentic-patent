@@ -1,0 +1,29 @@
+{
+  "entities": [
+    {"id": "chair", "name": "chair", "type": "component", "observability": "external_structure", "novel": false, "aliases": []},
+    {"id": "frame", "name": "frame", "type": "component", "observability": "external_structure", "novel": false, "aliases": ["base frame"]},
+    {"id": "backrest", "name": "backrest", "type": "component", "observability": "external_structure", "novel": true, "aliases": ["back rest"]},
+    {"id": "pivot", "name": "pivot", "type": "component", "observability": "external_structure", "novel": false, "aliases": ["pivot joint"]},
+    {"id": "seat", "name": "seat", "type": "component", "observability": "external_structure", "novel": true, "aliases": []},
+    {"id": "rail", "name": "slide rail", "type": "component", "observability": "internal_structure", "novel": false, "aliases": ["rail"]},
+    {"id": "linkage", "name": "linkage", "type": "component", "observability": "internal_structure", "novel": true, "aliases": ["linkage bar", "mechanical linkage"]},
+    {"id": "spring", "name": "gas spring", "type": "component", "observability": "internal_structure", "novel": false, "aliases": []},
+    {"id": "knob", "name": "knob", "type": "component", "observability": "user_visible", "novel": false, "aliases": ["adjustment knob"]},
+    {"id": "tilt", "name": "pivotal movement", "type": "operation", "observability": "observable_behavior", "novel": true, "aliases": ["rearward tilt", "tilt"]},
+    {"id": "slide", "name": "translational movement", "type": "operation", "observability": "observable_behavior", "novel": true, "aliases": ["sliding movement"]},
+    {"id": "contact", "name": "lumbar contact", "type": "effect", "observability": "observable_behavior", "novel": false, "aliases": []}
+  ],
+  "relations": [
+    {"source": "backrest", "label": "is pivotally coupled to", "target": "frame", "kind": "structural"},
+    {"source": "seat", "label": "is supported for translational movement on", "target": "frame", "kind": "structural"},
+    {"source": "rail", "label": "is fixed to", "target": "frame", "kind": "structural"},
+    {"source": "linkage", "label": "is coupled to", "target": "backrest", "kind": "structural"},
+    {"source": "linkage", "label": "is coupled to", "target": "seat", "kind": "structural"},
+    {"source": "tilt", "label": "is a movement of", "target": "backrest", "kind": "dependency"},
+    {"source": "slide", "label": "is a movement of", "target": "seat", "kind": "dependency"},
+    {"source": "tilt", "label": "causes", "target": "slide", "kind": "causal"},
+    {"source": "spring", "label": "resists", "target": "tilt", "kind": "functional"},
+    {"source": "knob", "label": "adjusts the attachment point of", "target": "linkage", "kind": "functional"},
+    {"source": "slide", "label": "maintains", "target": "contact", "kind": "causal"}
+  ]
+}
