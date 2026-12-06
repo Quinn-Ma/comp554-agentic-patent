@@ -41,7 +41,7 @@ From `results/offline/summary.json` (3,265 as-filed method claims, extractive DK
 | drop the last element | N down | 43.5% | -0.057 | -0.002 |
 | first "a" after the transition to "the" | F down | 80.4% | -0.057 | -0.009 |
 | append a result clause | A up | 100% | +0.060 | -0.010 |
-| merge all elements into one | K up | 99.9% | +0.131 | -0.015 |
+| merge all elements into one | K up | 99.9% | +0.131 | -0.014 |
 
 - Abstraction risk is highest for Consumer Electronics (0.45) and Computer Science (0.40)
   claims and lowest for Electrical Engineering (0.26).
@@ -73,6 +73,8 @@ From `results/offline/summary.json` (3,265 as-filed method claims, extractive DK
 | `scripts/time_pipeline.py` | Local time and prompt sizes per iteration (`results/timing.json`). |
 | `scripts/run_batch.py`, `scripts/summarize_batch.py` | The live evaluation and its tables. |
 | `scripts/score_examples.py` | Scores the hand-built examples. |
+| `scripts/make_agentic_figures.py` | Draws the four figures of `report.pdf` from `results/` (into `report/figures/`). |
+| `report.pdf` | The final report (IEEE conference format). |
 | `tests/` | 32 offline tests. |
 | `results/` | Outputs of the offline study, the selection counts and the timing. |
 
